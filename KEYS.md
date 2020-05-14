@@ -1,4 +1,4 @@
-<h2> CH2 KEYS
+<h2> KEYS
 <h3>Super Key</h3>
 <p>
 <b>Super Key</b> is defined as a set of attributes within a table that can uniquely identify each record within a table. Super Key is a superset of Candidate key.</p>
