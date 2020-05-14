@@ -22,4 +22,6 @@ Candidate keys are defined as the minimal set of fields which can uniquely ident
 <hr>
 <h3>Schema Diagrams</h3>
 <p>A database schema, along with primary ket and foreign-key constraints, can be depicted by schema diagrams.
-<p><img src = "https://media.cheggcdn.com/media/ab2/ab2ae681-a3fe-4b75-a00a-fb8c264ebd26/php6z8bhY.png" weight = "200" height = "200"></p>
+<p><img src = "https://media.cheggcdn.com/media/ab2/ab2ae681-a3fe-4b75-a00a-fb8c264ebd26/php6z8bhY.png" weight = "350" height = "350" style=” display:block;” alt = "Schema diagram for the university"></p>
+<li> Schema diagram for the university database.
+<hr>
