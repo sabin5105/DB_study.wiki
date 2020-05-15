@@ -1,7 +1,7 @@
-<h2> SQL </h3>
+<h2> SQL </h2>
 <hr>
 <p>
-<h3> Basic Types </h3>
+<h4> Basic Types </h4>
 <ul>
   <li> <b>char</b>(n) : A fixed-length character string with user-specified length n. </li>
   <li> <b>varchar</b>(n) : A variable-length character string with user-specified maximum length n. </li>
@@ -11,7 +11,7 @@
   <li> <b>real, double precision</b> : Floating-point and double-precision floating-point numbers with machine-dependent precision. </li>
   <li> <b>float</b> : A floating-point number with precision of at least n digits. </li>
 </ul></p>
-<p><h3> Basic Schema definition </h3>
+<p><h4> Basic Schema definition </h4>
 <img src = "https://img1.daumcdn.net/thumb/R720x0.q80/?scode=mtistory2&fname=http%3A%2F%2Fcfile2.uf.tistory.com%2Fimage%2F99A8713359CC3BCE0F95FE" alt = "create_table" weight = "250" height = "250">
 <ul>
   <li> <b>primary key</b> : The <b>primary-key</b> specification says that attributes A<sub>j1</sub>, A<sub>j2</sub> ... form the primary key for the relation.</li>
